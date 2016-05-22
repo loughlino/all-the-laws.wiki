@@ -10,7 +10,8 @@ Welcome to the all-the-laws wiki!
 
 **['Bad Language: Words and Phrases to Avoid in Business'](https://www.amazon.co.uk/Bad-Language-Words-Phrases-Business/dp/1904915353/ref=sr_1_1?ie=UTF8&qid=1463739684&sr=8-1&keywords=Bad+Language%3A+Words+and+Phrases+to+Avoid+in+Business)**, Graham Edmonds, Southbank Publishing, London, 2008
 
-**['The Devil's Dictionary'](http://www.thedevilsdictionary.com), Ambrose Bierce, 1906 
+**['The Devil's Dictionary'](http://www.thedevilsdictionary.com)**, Ambrose Bierce, 1906
+ 
 Wikipedia where indicated
 
 Yes Minister where indicated
