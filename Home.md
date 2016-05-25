@@ -12,7 +12,7 @@ Welcome to the all-the-laws wiki!
 
 **['The Devil's Dictionary'](http://www.thedevilsdictionary.com)**, Ambrose Bierce, 1906
 
-**['Anguished English: An Anthology of Accidental Assaults Upon Our Language'](), Richard Lederer, Wyrick & Company, Charleston, 1987
+**['Anguished English: An Anthology of Accidental Assaults Upon Our Language']()**, Richard Lederer, Wyrick & Company, Charleston, 1987
 
  
 Wikipedia where indicated
